@@ -1,0 +1,27 @@
+{
+  "name": "emberwild",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "description": "An original procedural voxel-survival game.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "build:pages": "npm run build && node tools/prepare-pages.mjs",
+    "check": "tsc --noEmit --pretty false",
+    "test": "vitest run",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "dependencies": {
+    "three": "0.185.1"
+  },
+  "devDependencies": {
+    "@types/three": "0.185.1",
+    "typescript": "7.0.2",
+    "vite": "8.2.0",
+    "vitest": "4.1.10"
+  }
+}
